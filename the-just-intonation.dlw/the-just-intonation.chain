@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1810
+slug  : the-just-intonation
+seal  : 4ea5ab003999d0960060a34f49955da2964b782cf7ef900b98aa006352ca5902
+prev  : d72ffc4bb116d9db1efa88b0890194671e008435ea81d838eca5238aed8bdd30
+link  : a345f1362c6433daae211a59e92b1cac3eeb7b2b36f214919fe32cbddfd56411
+head  : 01813577af4e1df052fe2d823fed3d3411bd345e6965f89662b0d3d80862fc60
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
